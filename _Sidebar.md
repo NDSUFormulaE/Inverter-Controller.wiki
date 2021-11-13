@@ -8,6 +8,9 @@
   - [Clone this repository](Setup#clone-this-repository)
     - [Additional libraries](Setup#additional-libraries) 
 - [[Build]]
+  - [Building and Flashing using Arduino IDE (simpler)](Build#building-and-flashing-using-arduino-ide-simpler)
+    - [Monitoring Serial Output](Build#monitoring-serial-output) 
+  - [Building and Flashing using VSCode (simpler)](Build#building-and-flashing-using-vscode-recommended) 
 - [[CAN]]
   - [Hardware Level](CAN#hardware-level)
   - [J1939 Protocol](CAN#j1939-protocol)
