@@ -16,3 +16,5 @@
     - [Wiring](CAN#wiring)
     - [Bus layout](CAN#bus-layout)
   - [J1939 Protocol](CAN#j1939-protocol)
+    - [PGNs](CAN#pgns)
+    - [Transport Protocol](CAN#transport-protocol)
