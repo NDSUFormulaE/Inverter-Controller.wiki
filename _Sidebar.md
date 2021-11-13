@@ -13,4 +13,6 @@
   - [Building and Flashing using VSCode (recommended)](Build#building-and-flashing-using-vscode-recommended) 
 - [[CAN]]
   - [Hardware Level](CAN#hardware-level)
+    - [Wiring](CAN#wiring)
+    - [Bus layout](CAN#bus-layout)
   - [J1939 Protocol](CAN#j1939-protocol)
