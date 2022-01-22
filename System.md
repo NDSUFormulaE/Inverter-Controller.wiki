@@ -1,7 +1,7 @@
 # Overall System Layout
 [[/images/layout.jpg]]
 
-# Inverter I/O
+# Inverter Controller I/O
 [[/images/analogs.jpg]]
 [[/images/digitals.jpg]]
 
