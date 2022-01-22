@@ -1,5 +1,7 @@
 - [[Home]]
 - [[System]]
+  - [System Layout](System#overall-system-layout)
+  - [Inverter Controller I/O Definitions](System#inverter-io)
 - [[Setup]]
   - [Tools](Setup#tools)
     - [Arduino IDE](Setup#arduino-ide-setup) 
