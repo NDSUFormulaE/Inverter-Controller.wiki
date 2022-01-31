@@ -1,1 +1,1 @@
-# LCD 4x20 Display
+# LCD 20x4 Display
